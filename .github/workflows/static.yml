@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide: Let's Play Democracy | ACV-CSC</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            /* Officiële ACV-CSC Kleuren */
+            --acv-green: #009640; 
+            --acv-dark-grey: #333333;
+            --acv-light-grey: #f4f4f4;
+            --white: #ffffff;
+            --accent-orange: #f39200; /* Subtiel voor highlights */
+        }
+
+        body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--acv-dark-grey);
+            background-color: #dee2e6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 1.5rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--acv-green);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            max-width: 180px;
+            margin-bottom: 1rem;
+        }
+
+        .hero {
+            background-color: var(--acv-green);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto 4rem;
+            padding: 0 1rem;
+        }
+
+        .step-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 8px solid var(--acv-green);
+        }
+
+        h1 { margin: 0; font-size: 1.8rem; color: var(--acv-green); }
+        h2 { color: var(--acv-green); font-size: 1.5rem; margin-top: 0; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        h3 { color: var(--acv-dark-grey); font-size: 1.1rem; font-weight: bold; }
+
+        .step-number {
+            background: var(--acv-green);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Democratie-toets */
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .test-box {
+            background: var(--acv-light-grey);
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        .test-box i {
+            color: var(--acv-green);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Checklist */
+        .checklist-container {
+            background: var(--acv-dark-grey);
+            color: white;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #444;
+            cursor: pointer;
+        }
+
+        .checklist-item input {
+            margin-right: 15px;
+            width: 20px;
+            height: 20px;
+            accent-color: var(--acv-green);
+        }
+
+        footer {
+            background: var(--acv-light-grey);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+            border-top: 1px solid #ddd;
+        }
+
+        .btn-forms {
+            display: inline-block;
+            background: var(--accent-orange);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .step-card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://www.hetacv.be/docs/default-source/logos/logo_acv_csc_p_green_rgb.png" alt="ACV-CSC Logo" class="logo">
+    <h1>Let's Play Democracy</h1>
+</header>
+
+<div class="hero">
+    <p style="max-width: 600px; margin: 0 auto; font-size: 1.1rem;">
+        Begeleidingsgids voor de democratie-vorming. Gebruik deze tool stap voor stap tijdens de sessie.
+    </p>
+</div>
+
+<div class="container">
+
+    <div class="step-card">
+        <h2><span class="step-number">0</span> Walk the Talk</h2>
+        <p>Maak afspraken over veiligheid. Noteer op een flap de antwoorden op de vraag:</p>
+        <p style="background: #f9f9f9; padding: 10px; border-left: 4px solid var(--accent-orange); font-style: italic;">
+            "Wat heb jij nodig om hier zonder rem je mening te kunnen verwoorden?"
+        </p>
+        
+        <h3>1. Bal op de stip!</h3>
+        <p>Formuleer het gekozen thema als een stelling (bv. <em>"Vermogensbelasting is niet uitvoerbaar"</em>). Deelnemers kiezen direct een kant: <strong>Kop of Munt</strong> (buikgevoel).</p>
+    </div>
+
+    <div class="step-card">
+        <h2><span class="step-number">3</span> Spelers & Standpunten</h2>
+        <p>Zet 3 spelers (werkgevers, miljonairs, overheid, etc.) tegenover elkaar op het veld.</p>
+        <ul>
+            <li><strong>Opdracht:</strong> Match individueel de quotes (standpunt-kaartjes) aan de juiste spelers.</li>
+            <li><strong>Discussie:</strong> Waarom denk je dat speler X dit zegt?</li>
+            <li><strong>Oplossing:</strong> Onthul de namen achter de nummers.</li>
+        </ul>
+    </div>
+
+    <div class="step-card">
+        <h2><span class="step-number">4</span> Groene & Rode Kaarten</h2>
+        <p>Toets het standpunt aan de 4 democratische spelregels:</p>
+        
+        <div class="test-grid">
+            <div class="test-box"><i class="fas fa-equals"></i><br><strong>Gelijkheid</strong></div>
+            <div class="test-box"><i class="fas fa-gavel"></i><br><strong>Grondwet</strong></div>
+            <div class="test-box"><i class="fas fa-balance-scale"></i><br><strong>Macht</strong></div>
+            <div class="test-box"><i class="fas fa-shout"></i><br><strong>Vrijheid</strong></div>
+        </div>
+        <p>Wie faalt voor de toets krijgt een rode kaart. Bespreek de bevindingen tussen de groepjes.</p>
+    </div>
+
+    <div class="step-card">
+        <h2><span class="step-number">5</span> Hulplijnen & Finale</h2>
+        <p>Gebruik bij twijfel de <strong>QR-hulplijntjes</strong> voor inspiratie van bekende democraten.</p>
+        
+        <h3>6. Stemronde</h3>
+        <p>Iedereen neemt opnieuw plaats op het veld. Leg je eigen spelerskaart neer en verklaar je positie in 2 zinnen.</p>
+        <p><em>Leg tot slot het ACV-standpunt op het veld als kompas.</em></p>
+    </div>
+
+    <div class="checklist-container">
+        <h2 style="color: white; border-bottom: 1px solid #555;">📋 Voortgang bijhouden</h2>
+        <label class="checklist-item"><input type="checkbox"> Intro & Gespreksregels</label>
+        <label class="checklist-item"><input type="checkbox"> Thema & Stelling bepaald</label>
+        <label class="checklist-item"><input type="checkbox"> Spelerskaarten & Quotes gematcht</label>
+        <label class="checklist-item"><input type="checkbox"> Democratie-toets uitgevoerd</label>
+        <label class="checklist-item"><input type="checkbox"> Eind-stemronde voltooid</label>
+        <label class="checklist-item"><input type="checkbox"> Evaluatie-link gedeeld</label>
+        <br>
+        <a href="#" class="btn-forms">Naar de Evaluatie (Forms)</a>
+    </div>
+
+</div>
+
+<footer>
+    <p><strong>ACV-CSC Vorming</strong> &copy; 2026</p>
+    <p>Samen sterk voor democratie op de werkvloer en in de samenleving.</p>
+</footer>
+
+</body>
+</html>
